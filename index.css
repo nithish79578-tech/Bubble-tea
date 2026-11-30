@@ -1589,6 +1589,10 @@ footer {
         padding: unset;
         font-size: 12px;
     }
+    .sec-3-top {
+        text-align: center;
+    }
+
 
     .box {
         height: 198px;
