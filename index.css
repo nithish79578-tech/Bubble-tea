@@ -15,7 +15,7 @@
 
 :root {
     --font-color: #5B1D00D4;
-    --bg-color:#f4f0e5;
+    --bg-color: #f4f0e5;
 }
 
 body {
@@ -41,6 +41,7 @@ body {
     transition-timing-function: linear;
 
 }
+
 /* frist animation  */
 /* opening-animation- layers height alignment  */
 
@@ -106,6 +107,7 @@ body {
     height: 50px;
     transform: translateY(-6px);
 }
+
 /* nav -animation  */
 /* navbar bg-color  */
 
@@ -159,6 +161,7 @@ a:hover {
     transition: 0s;
     font-weight: bold;
 }
+
 /* bottle-move */
 /* / main-scroll image */
 /* bubble-tea image - alignment */
@@ -171,7 +174,7 @@ a:hover {
     animation: tea 1s linear forwards, tea-scroll linear both;
     animation-timeline: auto, scroll();
     animation-range: 0% 38%;
-    animation-duration: 1s; 
+    animation-duration: 1s;
     animation-timing-function: linear;
 }
 
@@ -423,7 +426,7 @@ a:hover {
     top: 64%;
     line-height: 55px;
     right: -55%;
-    z-index: 0; 
+    z-index: 0;
     /* animation  */
     animation-name: right-side;
     animation-duration: 1.2s;
@@ -466,8 +469,8 @@ a:hover {
 /* --------------section-2---------- */
 
 .about-section {
-   min-height: 100vh;
-   background-color: var(--bg-color);
+    min-height: 100vh;
+    background-color: var(--bg-color);
 
 }
 
@@ -518,7 +521,7 @@ a:hover {
     box-shadow: 1px 1px 10px #c76233;
     color: black !important;
     margin-left: 10px;
-    
+
 }
 
 /* ---------pics--------- */
@@ -642,7 +645,7 @@ a:hover {
 .sec-3-top {
     font-size: 30px;
     font-family: initial;
-    color:var(--font-color);
+    color: var(--font-color);
     font-weight: bold;
 
 }
@@ -1020,7 +1023,7 @@ a:hover {
     height: 49px;
     width: 49px !important;
     background-color: #F7E6CAD4;
-   color:var(--font-color);
+    color: var(--font-color);
     align-content: center;
     font-size: 25px;
     border-radius: 50%;
@@ -1096,7 +1099,8 @@ a:hover {
     width: max-content;
     flex-shrink: 0;
     gap: 20px;
-    will-change: transform; /* Browser- advance information */
+    will-change: transform;
+    /* Browser- advance information */
     animation: scroll 10s linear infinite;
 }
 
@@ -1104,6 +1108,7 @@ a:hover {
     to {
         transform: translateX(-50%);
     }
+
     from {
         transform: translateX(0%);
     }
@@ -1365,11 +1370,11 @@ footer {
 }
 
 @media only screen and (min-width:575px) and (max-width:600px) {
-        .search-box{
-            position: absolute;
-            top: 0 ;
-            right: -127px;
-        }
+    .search-box {
+        position: absolute;
+        top: 0;
+        right: -127px;
+    }
 }
 
 
@@ -1386,9 +1391,10 @@ footer {
         text-align: center;
 
     }
+
     .navbar-nav a {
-            width: 134px;
-    margin: auto !important;
+        width: 134px;
+        margin: auto !important;
     }
 
     .navbar-collapse {
@@ -1437,11 +1443,12 @@ footer {
     .BUBBLE-section {
         font-size: 38px;
         left: 16%;
-               top: -20%;
+        top: -20%;
         width: 100%;
     }
+
     .curved-line {
-    top: -2px;
+        top: -2px;
     }
 
     .phara {
@@ -1514,7 +1521,7 @@ footer {
 
     .badge-4 {
         top: 66%;
-        left: 28%  !important;
+        left: 28% !important;
     }
 
     .badge-5 {
@@ -1568,15 +1575,16 @@ footer {
     }
 
     .bubble-tea-5 {
-    height: 388px;
-    top: 13% !important;
-    left: -47% !important;
-    opacity: 0.4;
-}
+        height: 388px;
+        top: 13% !important;
+        left: -47% !important;
+        opacity: 0.4;
+    }
 
-.sip-staring {
-    font-size: 34px;
-}
+    .sip-staring {
+        font-size: 34px;
+    }
+
     .at-braw {
         padding: unset;
         font-size: 12px;
@@ -1586,7 +1594,7 @@ footer {
         height: 198px;
         width: 240px;
         font-size: 12px;
-        
+
     }
 
     .box h5 {
@@ -1690,7 +1698,7 @@ footer {
 
         line-height: unset;
         margin-bottom: unset !important;
-        margin-top: unset !important;
+        /* margin-top: unset !important; */
     }
 
 
