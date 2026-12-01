@@ -636,10 +636,9 @@ a:hover {
 
 .Brawed-Frash {
     position: absolute;
-    right: 3%;
+    right: 12%;
     top: 11%;
     z-index: 1;
-
 }
 
 .sec-3-top {
@@ -1034,11 +1033,12 @@ a:hover {
 .vector-1 {
     height: 26px;
     top: 25%;
+    left: 17%;
 }
-
-.vector-2 {
-    height: 34px;
-    top: 17%;
+    .vector-2 {
+    height: 35px;
+    top: 14%;
+    left: 7px;
 }
 
 .vector-3 {
@@ -1442,9 +1442,12 @@ footer {
 
     .BUBBLE-section {
         font-size: 38px;
-        left: 16%;
-        top: -20%;
+        left: -1%;
+        top: -29%;
         width: 100%;
+        animation: none;
+         display: flex!important;
+    align-items: center;
     }
 
     .curved-line {
@@ -1452,14 +1455,14 @@ footer {
     }
 
     .phara {
-        width: 84%;
+        width: 70%;
         font-size: 13px !important;
     }
 
-    .bubble-tea {
-        height: 324px;
-        left: 25%;
-        top: 242px;
+        .bubble-tea {
+        height: 391px;
+        left: 22%;
+        top: 39%;
         /* animation: unset; */
     }
 
@@ -1639,7 +1642,7 @@ footer {
 
     .m-v {
         flex-direction: column;
-        min-height: 100vh;
+               min-height: 612px;
         text-align: center;
     }
 
@@ -1704,6 +1707,14 @@ footer {
         margin-bottom: unset !important;
         /* margin-top: unset !important; */
     }
+    .review {
+    height: 181px;
+    width: 321px;
+    transition: 1s;
+}
+.names {
+    margin-left: 63px !important;
+}
 
 
 }
