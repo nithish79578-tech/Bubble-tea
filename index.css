@@ -1035,7 +1035,8 @@ a:hover {
     top: 25%;
     left: 17%;
 }
-    .vector-2 {
+
+.vector-2 {
     height: 35px;
     top: 14%;
     left: 7px;
@@ -1446,8 +1447,8 @@ footer {
         top: -29%;
         width: 100%;
         animation: none;
-         display: flex!important;
-    align-items: center;
+        display: flex !important;
+        align-items: center;
     }
 
     .curved-line {
@@ -1459,7 +1460,7 @@ footer {
         font-size: 13px !important;
     }
 
-        .bubble-tea {
+    .bubble-tea {
         height: 391px;
         left: 22%;
         top: 39%;
@@ -1592,6 +1593,7 @@ footer {
         padding: unset;
         font-size: 12px;
     }
+
     .sec-3-top {
         text-align: center;
     }
@@ -1642,7 +1644,7 @@ footer {
 
     .m-v {
         flex-direction: column;
-               min-height: 612px;
+        min-height: 612px;
         text-align: center;
     }
 
@@ -1707,14 +1709,21 @@ footer {
         margin-bottom: unset !important;
         /* margin-top: unset !important; */
     }
+
     .review {
-    height: 181px;
-    width: 321px;
-    transition: 1s;
-}
-.names {
-    margin-left: 63px !important;
-}
+        height: 181px;
+        width: 321px;
+        transition: 1s;
+    }
+
+    .names {
+        margin-left: 63px !important;
+    }
+
+    .terms {
+        text-align: center;
+        display: grid;
+    }
 
 
 }
